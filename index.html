@@ -29,7 +29,6 @@
       flex-direction: column;
     }
 
-    /* ════════ TOPBAR ════════ */
     .topbar {
       background: var(--red);
       display: flex; align-items: center;
@@ -51,22 +50,13 @@
       background: rgba(255,255,255,.25); color: #fff;
     }
 
-    /* ════════ PROGRESS BAR ════════ */
-    .progress-bar {
-      height: 3px; background: rgba(255,255,255,.3);
-      position: sticky; top: 52px; z-index: 19;
-    }
-    .progress-fill {
-      height: 100%; background: #fff;
-      transition: width .4s ease;
-    }
+    .progress-bar { height: 3px; background: rgba(255,255,255,.3); position: sticky; top: 52px; z-index: 19; }
+    .progress-fill { height: 100%; background: #fff; transition: width .4s ease; }
 
-    /* ════════ SCREENS ════════ */
     .screen { display: none; flex-direction: column; flex: 1; min-height: calc(100vh - 55px); }
     .screen.active { display: flex; animation: fadeIn .2s ease; }
     @keyframes fadeIn { from { opacity:0; transform:translateY(4px); } to { opacity:1; } }
 
-    /* ════════ LAYOUT HELPERS ════════ */
     .page-content  { padding: 24px 20px; flex: 1; }
     .page-title    { font-size: 18px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
     .page-subtitle { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
@@ -75,7 +65,6 @@
     .footer-legal  { text-align: center; font-size: 11px; color: var(--muted); margin-top: 10px; }
     .footer-legal a { color: var(--red); text-decoration: none; }
 
-    /* ════════ BUTTONS ════════ */
     .btn {
       display: block; width: 100%;
       padding: 14px; border: none; border-radius: 24px;
@@ -93,33 +82,10 @@
       display: block; text-align: center; padding: 10px 0;
     }
 
-    /* ════════ RADIO LIST ════════ */
-    .radio-list { display: flex; flex-direction: column; }
-    .radio-item {
-      display: flex; align-items: center; gap: 14px;
-      padding: 14px 0; border-bottom: 1px solid var(--border); cursor: pointer;
-    }
-    .radio-circle {
-      width: 20px; height: 20px; border-radius: 50%;
-      border: 2px solid #BDBDBD; flex-shrink: 0;
-      display: flex; align-items: center; justify-content: center;
-      transition: border-color .2s;
-    }
-    .radio-circle.sel { border-color: var(--red); }
-    .radio-circle.sel::after { content:''; width:10px; height:10px; border-radius:50%; background:var(--red); }
-    .radio-label           { font-size: 14px; color: var(--text); }
-    .radio-label.highlight { color: var(--red); font-weight: 500; }
-
-    /* ════════ OUTLINED FIELD ════════ */
-    .field {
-      border: 1.5px solid var(--border); border-radius: 8px;
-      padding: 10px 14px 8px; margin-bottom: 16px;
-    }
+    .field { border: 1.5px solid var(--border); border-radius: 8px; padding: 10px 14px 8px; margin-bottom: 16px; }
     .field label  { display: block; font-size: 11px; color: var(--muted); margin-bottom: 2px; }
-    .field input,
-    .field select { width:100%; border:none; outline:none; font-size:15px; font-family:inherit; color:var(--text); background:transparent; }
+    .field input, .field select { width:100%; border:none; outline:none; font-size:15px; font-family:inherit; color:var(--text); background:transparent; }
 
-    /* ════════ DNI PREVIEW ════════ */
     .dni-preview {
       width: 100%; max-width: 260px; height: 160px;
       background: #F0F0F0; border-radius: 12px;
@@ -130,9 +96,8 @@
     .foto-title span { color: var(--red); }
     .foto-hint       { font-size: 13px; color: var(--muted); line-height: 1.6; }
 
-    /* ════════ CHECK CIRCLE ════════ */
-    .check-wrap { position: relative; width: 100px; height: 100px; margin-bottom: 28px; flex-shrink:0; }
-    .check-gray { position:absolute; bottom:0; left:0; width:52px; height:52px; border-radius:50%; background:#BDBDBD; opacity:.5; }
+    .check-wrap  { position: relative; width: 100px; height: 100px; margin-bottom: 28px; flex-shrink:0; }
+    .check-gray  { position:absolute; bottom:0; left:0; width:52px; height:52px; border-radius:50%; background:#BDBDBD; opacity:.5; }
     .check-green {
       position:absolute; top:0; right:0; width:74px; height:74px; border-radius:50%;
       background: var(--green); display:flex; align-items:center; justify-content:center;
@@ -143,22 +108,6 @@
     .check-title    { font-size: 20px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
     .check-subtitle { font-size: 14px; color: var(--muted); line-height: 1.5; }
 
-    /* ════════ SECTION DIVIDER ════════ */
-    .section-divider {
-      display: flex; align-items: center; gap: 10px;
-      padding: 10px 20px;
-      background: var(--gray);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      font-size: 11px; font-weight: 700; letter-spacing: .6px;
-      color: var(--muted); text-transform: uppercase;
-    }
-    .section-divider .dot {
-      width: 8px; height: 8px; border-radius: 50%;
-      flex-shrink: 0;
-    }
-
-    /* ════════ FIRMA ════════ */
     .firma-content { flex:1; display:flex; flex-direction:column; padding:0 16px 16px; }
     .firma-title   { font-size:17px; font-weight:700; color:var(--text); text-align:center; padding:16px 0 12px; }
     .canvas-wrap   { background:#fff; border-radius:8px; border:1px solid var(--border); overflow:hidden; flex-shrink:0; }
@@ -174,7 +123,6 @@
     .terms-text   { font-size:12px; color:var(--muted); line-height:1.5; }
     .terms-text a { color:var(--blue); text-decoration:none; }
 
-    /* ════════ OTP ════════ */
     .otp-inputs { display:flex; gap:10px; justify-content:center; margin-bottom:8px; }
     .otp-inputs input {
       width:44px; height:48px; border:none; border-bottom:2px solid var(--border);
@@ -183,157 +131,63 @@
     }
     .otp-inputs input:focus { border-color:var(--red); }
 
-    /* ════════ LOADING OVERLAY ════════ */
-    .overlay {
-      display:none; position:fixed; inset:0;
-      background:rgba(0,0,0,.5);
-      align-items:center; justify-content:center; z-index:50;
-    }
+    .overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,.5); align-items:center; justify-content:center; z-index:50; }
     .overlay.on { display:flex; }
-    .loading-box {
-      background:#fff; border-radius:12px;
-      padding:28px 36px; display:flex; flex-direction:column; align-items:center; gap:14px; min-width:220px;
-    }
+    .loading-box { background:#fff; border-radius:12px; padding:28px 36px; display:flex; flex-direction:column; align-items:center; gap:14px; min-width:220px; }
     .spinner { width:36px; height:36px; border:3px solid #f0f0f0; border-top:3px solid var(--red); border-radius:50%; animation:spin .8s linear infinite; }
     @keyframes spin { to { transform:rotate(360deg); } }
     .loading-label { font-size:14px; color:var(--text); text-align:center; line-height:1.5; }
 
-    /* ════════ MODAL (bottom sheet) ════════ */
     .modal-bg { display:none; position:fixed; inset:0; background:rgba(0,0,0,.5); align-items:flex-end; justify-content:center; z-index:100; }
     .modal-bg.on { display:flex; }
-    .modal-box {
-      background:#fff; border-radius:16px 16px 0 0;
-      padding:28px 24px 36px; width:100%; max-width:480px;
-      position:relative; animation:slideUp .25s ease;
-    }
+    .modal-box { background:#fff; border-radius:16px 16px 0 0; padding:28px 24px 36px; width:100%; max-width:480px; position:relative; animation:slideUp .25s ease; }
     @keyframes slideUp { from{transform:translateY(100%)} to{transform:none} }
     .modal-close { position:absolute; top:14px; right:16px; background:none; border:none; cursor:pointer; color:var(--muted); font-size:18px; }
     .modal-title    { font-size:16px; font-weight:700; color:var(--text); margin-bottom:6px; }
     .modal-subtitle { font-size:13px; color:var(--muted); margin-bottom:20px; line-height:1.5; }
 
-    /* ════════ ASM STYLES ════════ */
-    .asm-header {
-      background: #E3F2FD; border-bottom: 1px solid #BBDEFB;
-      display: flex; flex-wrap: wrap; gap: 6px 16px;
-      padding: 8px 12px; font-size: 11px;
-    }
-    .asm-hcol  { display:flex; flex-direction:column; }
-    .asm-hlabel{ color: var(--muted); font-size:10px; }
-    .asm-hval  { color: var(--text); font-weight:600; font-size:11px; }
-
-    .asm-section-title {
-      font-size: 13px; font-weight: 700; color: var(--text);
-      margin: 8px 0 6px; padding-left: 2px;
-    }
-    .asm-card {
-      background: #fff; border: 1px solid var(--border);
-      border-radius: 8px; padding: 12px;
-    }
+    /* ASM */
+    .asm-header { background: #E3F2FD; border-bottom: 1px solid #BBDEFB; display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 8px 12px; font-size: 11px; }
+    .asm-hcol   { display:flex; flex-direction:column; }
+    .asm-hlabel { color: var(--muted); font-size:10px; }
+    .asm-hval   { color: var(--text); font-weight:600; font-size:11px; }
+    .asm-section-title { font-size: 13px; font-weight: 700; color: var(--text); margin: 8px 0 6px; padding-left: 2px; }
+    .asm-card { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 12px; }
     .asm-field { display:flex; flex-direction:column; flex:1; min-width:0; }
     .asm-field label { font-size:10px; color:var(--muted); margin-bottom:3px; font-weight:500; }
-    .asm-input {
-      border: 1px solid var(--border); border-radius:4px;
-      padding: 6px 8px; font-size:12px; font-family:inherit;
-      color:var(--text); background:#FAFAFA; outline:none; width:100%;
-    }
+    .asm-input { border: 1px solid var(--border); border-radius:4px; padding: 6px 8px; font-size:12px; font-family:inherit; color:var(--text); background:#FAFAFA; outline:none; width:100%; }
     .asm-input:focus { border-color: #1976D2; background:#fff; }
-    .asm-select-fake {
-      border: 1px solid var(--border); border-radius:4px;
-      padding: 6px 8px; font-size:12px; color:var(--text);
-      background:#FAFAFA; display:flex; justify-content:space-between;
-      cursor:pointer;
-    }
+    .asm-select-fake { border: 1px solid var(--border); border-radius:4px; padding: 6px 8px; font-size:12px; color:var(--text); background:#FAFAFA; display:flex; justify-content:space-between; cursor:pointer; }
     .asm-row2 { display:flex; gap:8px; flex-wrap:wrap; }
     .asm-row2 > * { flex:1; min-width:120px; }
     .asm-row3 { display:flex; gap:8px; flex-wrap:wrap; }
     .asm-row3 > * { flex:1; min-width:100px; }
     .asm-row-split { display:flex; flex-wrap:wrap; }
-
-    .asm-cuenta-add {
-      border: 1.5px dashed #90CAF9; border-radius:6px;
-      padding: 10px; text-align:center; font-size:12px;
-      color: #1976D2; cursor:pointer; margin-bottom:6px;
-    }
-    .asm-cuenta-item {
-      border: 1px solid var(--border); border-radius:6px;
-      padding: 8px 10px; margin-bottom:4px; cursor:pointer;
-    }
+    .asm-cuenta-add { border: 1.5px dashed #90CAF9; border-radius:6px; padding: 10px; text-align:center; font-size:12px; color: #1976D2; cursor:pointer; margin-bottom:6px; }
+    .asm-cuenta-item { border: 1px solid var(--border); border-radius:6px; padding: 8px 10px; margin-bottom:4px; cursor:pointer; }
     .asm-cuenta-item.selected { border-color:#1976D2; background:#E3F2FD; }
     .asm-cuenta-num    { font-size:12px; font-weight:600; color:var(--text); }
     .asm-cuenta-method { font-size:10px; color:var(--muted); }
-
     .asm-table { width:100%; border-collapse:collapse; font-size:11px; }
-    .asm-table th {
-      background:#F5F5F5; padding:8px 6px; text-align:left;
-      font-weight:600; color:var(--muted); border-bottom:1px solid var(--border);
-      white-space:nowrap;
-    }
+    .asm-table th { background:#F5F5F5; padding:8px 6px; text-align:left; font-weight:600; color:var(--muted); border-bottom:1px solid var(--border); white-space:nowrap; }
     .asm-table td { padding:8px 6px; border-bottom:1px solid #F0F0F0; vertical-align:middle; }
     .asm-icon-btn { background:none; border:none; cursor:pointer; font-size:14px; padding:2px 4px; }
-
-    .asm-btn-agregar {
-      display:block; margin-top:12px;
-      background: #1976D2; color:#fff;
-      border:none; border-radius:6px;
-      padding:8px 20px; font-family:inherit; font-size:13px;
-      font-weight:600; cursor:pointer;
-    }
+    .asm-btn-agregar { display:block; margin-top:12px; background: #1976D2; color:#fff; border:none; border-radius:6px; padding:8px 20px; font-family:inherit; font-size:13px; font-weight:600; cursor:pointer; }
     .asm-btn-agregar:hover { background:#1565C0; }
-
-    .asm-pay-chip {
-      padding:6px 14px; border:1px solid var(--border);
-      border-radius:4px; font-family:inherit; font-size:12px;
-      background:#fff; cursor:pointer; transition:all .15s;
-    }
+    .asm-pay-chip { padding:6px 14px; border:1px solid var(--border); border-radius:4px; font-family:inherit; font-size:12px; background:#fff; cursor:pointer; transition:all .15s; }
     .asm-pay-chip.selected { border-color:#1976D2; background:#E3F2FD; color:#1976D2; font-weight:600; }
-
-    .asm-detalle-box {
-      background:#E3F2FD; border:1px solid #BBDEFB;
-      border-radius:8px; padding:14px; margin-top:12px;
-    }
-    .asm-detalle-row {
-      display:flex; justify-content:space-between;
-      font-size:12px; color:var(--text); padding:3px 0;
-      border-bottom:1px solid #BBDEFB;
-    }
+    .asm-detalle-box { background:#E3F2FD; border:1px solid #BBDEFB; border-radius:8px; padding:14px; margin-top:12px; }
+    .asm-detalle-row { display:flex; justify-content:space-between; font-size:12px; color:var(--text); padding:3px 0; border-bottom:1px solid #BBDEFB; }
     .asm-detalle-row:last-of-type { border-bottom:none; font-weight:700; }
-    .asm-btn-generar {
-      display:block; width:100%; margin-top:12px;
-      background:#1976D2; color:#fff; border:none; border-radius:6px;
-      padding:10px; font-family:inherit; font-size:13px; font-weight:600; cursor:pointer;
-    }
+    .asm-btn-generar { display:block; width:100%; margin-top:12px; background:#1976D2; color:#fff; border:none; border-radius:6px; padding:10px; font-family:inherit; font-size:13px; font-weight:600; cursor:pointer; }
     .asm-btn-generar:hover { background:#1565C0; }
-
-    .asm-status-bar {
-      background:#E8F5E9; border-radius:6px; padding:10px 14px;
-      position:relative; overflow:hidden;
-    }
-    .asm-status-fill {
-      position:absolute; inset:0; background:var(--green); opacity:.15;
-    }
+    .asm-status-bar { background:#E8F5E9; border-radius:6px; padding:10px 14px; position:relative; overflow:hidden; }
+    .asm-status-fill { position:absolute; inset:0; background:var(--green); opacity:.15; }
     .asm-status-label { position:relative; font-size:12px; color:#2E7D32; font-weight:600; }
-    .asm-doc-btn {
-      padding:6px 14px; border:1px solid var(--border);
-      border-radius:4px; font-family:inherit; font-size:12px;
-      background:#fff; cursor:pointer;
-    }
-
-    .asm-footer {
-      position:fixed; bottom:0; left:0; right:0;
-      background:#fff; border-top:1px solid var(--border);
-      padding:12px 16px; display:flex; justify-content:space-between; align-items:center;
-      z-index:15;
-    }
-    .asm-btn-cancel {
-      background:#fff; border:1.5px solid var(--red); color:var(--red);
-      border-radius:6px; padding:8px 20px;
-      font-family:inherit; font-size:13px; font-weight:600; cursor:pointer;
-    }
-    .asm-btn-next {
-      background:#1976D2; color:#fff; border:none;
-      border-radius:6px; padding:8px 20px;
-      font-family:inherit; font-size:13px; font-weight:600; cursor:pointer;
-    }
+    .asm-doc-btn { padding:6px 14px; border:1px solid var(--border); border-radius:4px; font-family:inherit; font-size:12px; background:#fff; cursor:pointer; }
+    .asm-footer { position:fixed; bottom:0; left:0; right:0; background:#fff; border-top:1px solid var(--border); padding:12px 16px; display:flex; justify-content:space-between; align-items:center; z-index:15; }
+    .asm-btn-cancel { background:#fff; border:1.5px solid var(--red); color:var(--red); border-radius:6px; padding:8px 20px; font-family:inherit; font-size:13px; font-weight:600; cursor:pointer; }
+    .asm-btn-next { background:#1976D2; color:#fff; border:none; border-radius:6px; padding:8px 20px; font-family:inherit; font-size:13px; font-weight:600; cursor:pointer; }
     .asm-btn-next:disabled { background:#BDBDBD; cursor:not-allowed; }
     .asm-btn-next:not(:disabled):hover { background:#1565C0; }
   </style>
@@ -341,44 +195,9 @@
 <body>
 
   <!-- ══════════════════════════════════════════
-       FASE 1 — AVA: Selección de trámite
+       FASE 1 — AVA: Datos del cliente (pantalla inicial)
   ══════════════════════════════════════════ -->
-  <div id="s1" class="screen active">
-    <div class="topbar">
-      <button class="topbar-btn" onclick="closeFlow()">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-      </button>
-      <svg class="topbar-logo" viewBox="0 0 72 28" fill="none"><text x="0" y="22" font-family="Roboto,sans-serif" font-size="22" font-weight="700" fill="white">Claro</text></svg>
-      <span style="flex:1"></span>
-      <span class="topbar-tag">AVA</span>
-    </div>
-    <div class="progress-bar"><div class="progress-fill" style="width:10%"></div></div>
-
-    <div class="page-content">
-      <p class="page-title">Trámites</p>
-      <p class="page-subtitle">Seleccioná el tipo de trámite</p>
-      <div class="radio-list">
-        <div class="radio-item" onclick="selectTramite(this,'Activación móvil NO presencial')"><div class="radio-circle"></div><span class="radio-label highlight">Activación móvil NO presencial</span></div>
-        <div class="radio-item" onclick="selectTramite(this,'Activación de nueva línea')"><div class="radio-circle"></div><span class="radio-label highlight">Activación de nueva línea</span></div>
-        <div class="radio-item" onclick="selectTramite(this,'Activación fija')"><div class="radio-circle"></div><span class="radio-label">Activación fija</span></div>
-        <div class="radio-item" onclick="selectTramite(this,'Alta de seguro')"><div class="radio-circle"></div><span class="radio-label">Alta de seguro</span></div>
-        <div class="radio-item" onclick="selectTramite(this,'Cambio de SIM')"><div class="radio-circle"></div><span class="radio-label">Cambio de SIM</span></div>
-        <div class="radio-item" onclick="selectTramite(this,'Cambio de terminal')"><div class="radio-circle"></div><span class="radio-label">Cambio de terminal</span></div>
-        <div class="radio-item" onclick="selectTramite(this,'Portabilidad')"><div class="radio-circle"></div><span class="radio-label">Portabilidad</span></div>
-        <div class="radio-item" onclick="selectTramite(this,'Portabilidad NO presencial')"><div class="radio-circle"></div><span class="radio-label">Portabilidad NO presencial</span></div>
-        <div class="radio-item" onclick="selectTramite(this,'Servicio técnico')"><div class="radio-circle"></div><span class="radio-label">Servicio técnico</span></div>
-        <div class="radio-item" onclick="selectTramite(this,'Validación de trámite postventa')"><div class="radio-circle"></div><span class="radio-label">Validación de trámite postventa</span></div>
-      </div>
-    </div>
-    <div class="footer">
-      <button class="btn btn-primary" id="btnS1" disabled onclick="goTo('s2',25)">Continuar</button>
-    </div>
-  </div>
-
-  <!-- ══════════════════════════════════════════
-       FASE 1 — AVA: Datos del cliente
-  ══════════════════════════════════════════ -->
-  <div id="s2" class="screen">
+  <div id="s2" class="screen active">
     <div class="topbar">
       <button class="topbar-btn" onclick="closeFlow()">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -413,7 +232,7 @@
       <button class="topbar-btn" onclick="closeFlow()">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
-      <span class="topbar-title" id="titleFrente">AVA - Portabilidad</span>
+      <span class="topbar-title">AVA - Portabilidad</span>
       <span class="topbar-tag">AVA</span>
     </div>
     <div class="progress-bar"><div class="progress-fill" style="width:40%"></div></div>
@@ -439,7 +258,7 @@
       <button class="topbar-btn" onclick="closeFlow()">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
-      <span class="topbar-title" id="titleDorso">AVA - Portabilidad</span>
+      <span class="topbar-title">AVA - Portabilidad</span>
       <span class="topbar-tag">AVA</span>
     </div>
     <div class="progress-bar"><div class="progress-fill" style="width:55%"></div></div>
@@ -508,7 +327,6 @@
     </div>
 
     <div style="padding:0 12px 80px;">
-      <!-- Datos del cliente -->
       <div class="asm-section-title">Datos del cliente</div>
       <div class="asm-card">
         <div class="asm-row3">
@@ -523,24 +341,14 @@
         </div>
       </div>
 
-      <!-- Cuentas -->
       <div class="asm-row-split" style="margin-top:12px; gap:10px;">
         <div style="flex:0 0 38%;">
           <div class="asm-section-title">Cuentas</div>
           <div class="asm-card" style="padding:8px;">
             <div class="asm-cuenta-add">+ Cuenta nueva</div>
-            <div class="asm-cuenta-item selected">
-              <div class="asm-cuenta-num">4601555388</div>
-              <div class="asm-cuenta-method">Método de pago: BANCO (VENTANILLA)</div>
-            </div>
-            <div class="asm-cuenta-item">
-              <div class="asm-cuenta-num">4601555982</div>
-              <div class="asm-cuenta-method">Método de pago: BANCO (VENTANILLA)</div>
-            </div>
-            <div class="asm-cuenta-item">
-              <div class="asm-cuenta-num">4601555032</div>
-              <div class="asm-cuenta-method">Método de pago: TARJETA</div>
-            </div>
+            <div class="asm-cuenta-item selected"><div class="asm-cuenta-num">4601555388</div><div class="asm-cuenta-method">Método de pago: BANCO (VENTANILLA)</div></div>
+            <div class="asm-cuenta-item"><div class="asm-cuenta-num">4601555982</div><div class="asm-cuenta-method">Método de pago: BANCO (VENTANILLA)</div></div>
+            <div class="asm-cuenta-item"><div class="asm-cuenta-num">4601555032</div><div class="asm-cuenta-method">Método de pago: TARJETA</div></div>
           </div>
         </div>
         <div style="flex:1;">
@@ -594,7 +402,6 @@
 
     <div style="padding:0 12px 80px;">
       <div class="asm-row-split" style="gap:10px; margin-top:12px;">
-        <!-- Izquierda: formulario oferta -->
         <div style="flex:0 0 44%;">
           <div class="asm-field" style="margin-bottom:8px;"><label>Total de líneas para activar</label><input class="asm-input" value="1" style="max-width:80px;"/></div>
           <div class="asm-section-title">Oferta comercial</div>
@@ -620,7 +427,6 @@
             <p id="lineasRestantes" style="font-size:11px;color:var(--muted);margin-top:6px;">Te quedan 1 líneas por activar</p>
           </div>
         </div>
-        <!-- Derecha: detalle -->
         <div style="flex:1;">
           <div class="asm-section-title">Detalle</div>
           <div class="asm-card" id="detalleEmpty" style="min-height:200px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--muted);font-size:13px;text-align:center;gap:8px;">
@@ -715,7 +521,6 @@
         </div>
       </div>
 
-      <!-- Detalle de facturación -->
       <div class="asm-detalle-box">
         <div class="asm-detalle-row"><span>Subtotal</span><span>$0,00</span></div>
         <div class="asm-detalle-row"><span>Interés/Descuento</span><span>$0,00</span></div>
@@ -814,7 +619,7 @@
               <td><div class="asm-select-fake" style="font-size:11px;">DIST ▾</div></td>
               <td><input class="asm-input" value="89543182461289775" style="width:140px;font-size:11px;"/></td>
               <td style="font-size:10px;">7001335 - USIM Trio Half Card</td>
-              <td><input class="asm-input" id="nroPortacion" value="3512830529" style="width:100px;"/></td>
+              <td><input class="asm-input" value="3512830529" style="width:100px;"/></td>
               <td><div class="asm-select-fake" style="font-size:11px;">PROP ▾</div></td>
               <td><input class="asm-input" value="999999999999556" style="width:130px;font-size:11px;"/></td>
               <td style="font-size:10px;">70004218 - Nkia 3300 2G</td>
@@ -934,13 +739,9 @@
   </div>
 
   <script>
-    // ─── Estado ───
-    var tramite     = '';
-    var hasSig      = false;
-    var otpVals     = ['','','',''];
+    var hasSig  = false;
+    var otpVals = ['','','',''];
     var canvas, ctx, drawing = false;
-
-    // ─── Navegación ───
     var canvasReady = false;
 
     function goTo(id, progress) {
@@ -948,44 +749,23 @@
       document.getElementById(id).classList.add('active');
       document.querySelectorAll('.progress-fill').forEach(function(b){ b.style.width = progress + '%'; });
       window.scrollTo(0, 0);
-      if (id === 's7' && !canvasReady) {
-        canvasReady = true;
-        setTimeout(initCanvas, 50);
-      }
+      if (id === 's7' && !canvasReady) { canvasReady = true; setTimeout(initCanvas, 50); }
     }
 
     function closeModal(id){ document.getElementById(id).classList.remove('on'); }
 
-    // ─── Loading helper ───
     function simulateLoad(nextId, progress, label) {
       var ov = document.getElementById('loadingOverlay');
       document.getElementById('loadingLabel').innerHTML = label + '<br/>Esperá por favor.';
       ov.classList.add('on');
-      setTimeout(function(){
-        ov.classList.remove('on');
-        goTo(nextId, progress);
-      }, 1800);
+      setTimeout(function(){ ov.classList.remove('on'); goTo(nextId, progress); }, 1800);
     }
 
-    // ─── S1: Trámite ───
-    function selectTramite(el, name) {
-      document.querySelectorAll('.radio-circle').forEach(function(c){ c.classList.remove('sel'); });
-      el.querySelector('.radio-circle').classList.add('sel');
-      tramite = name;
-      document.getElementById('btnS1').disabled = false;
-      // Actualizar títulos de pantallas de foto
-      var t = 'AVA - ' + name;
-      document.getElementById('titleFrente').textContent = t;
-      document.getElementById('titleDorso').textContent  = t;
-    }
-
-    // ─── S2: DNI ───
     function checkDni(){
       document.getElementById('btnS2').disabled =
         document.getElementById('nroDoc').value.trim().length < 7;
     }
 
-    // ─── S7: Canvas firma ───
     function initCanvas(){
       canvas = document.getElementById('sigCanvas');
       canvas.width = canvas.offsetWidth || (window.innerWidth - 32);
@@ -1018,40 +798,29 @@
       var ov = document.getElementById('loadingOverlay');
       document.getElementById('loadingLabel').innerHTML = 'Firmando trámite...<br/>Esperá por favor.';
       ov.classList.add('on');
-      setTimeout(function(){
-        ov.classList.remove('on');
-        document.getElementById('modalAdj').classList.add('on');
-      }, 2000);
+      setTimeout(function(){ ov.classList.remove('on'); document.getElementById('modalAdj').classList.add('on'); }, 2000);
     }
 
     function onAdjuntar()    { closeModal('modalAdj'); goTo('s8', 93); }
     function onSinAdjuntar() { closeModal('modalAdj'); goTo('s8', 93); }
 
-    // ─── S8: OTP ───
     function otpNext(input, idx){
       otpVals[idx] = input.value;
       if(input.value && idx < 3) document.querySelectorAll('.otp-d')[idx+1].focus();
       document.getElementById('btnOtp').disabled = !otpVals.every(function(v){ return v!==''; });
     }
 
-    function onOtpContinuar(){
-      document.getElementById('modalOtp').classList.add('on');
-    }
+    function onOtpContinuar(){ document.getElementById('modalOtp').classList.add('on'); }
 
     function onOtpAceptar(){
       closeModal('modalOtp');
-      // ── Flujo completo ── notifica a Android para ir a Observaciones
       try { Android.onProcessCompleted(); } catch(e) { /* back nativo */ }
     }
 
-    // ─── Cerrar todo el WebView ───
     function closeFlow(){
       try { Android.onCloseWebView(); } catch(e) { history.back(); }
     }
 
-
-
-    // ─── ASM helpers ───
     function showOfertaAgregada() {
       document.getElementById('detalleEmpty').style.display = 'none';
       document.getElementById('detalleTable').style.display = 'block';
@@ -1059,17 +828,9 @@
       document.getElementById('btnSiguienteProducto').disabled = false;
     }
 
-    function showModalEditar() {
-      document.getElementById('modalEditar').classList.add('on');
-    }
-
-    function enableSiguiente() {
-      document.getElementById('btnSiguienteProducto').disabled = false;
-    }
-
-    function selectChip(el) {
-      el.classList.toggle('selected');
-    }
+    function showModalEditar() { document.getElementById('modalEditar').classList.add('on'); }
+    function enableSiguiente() { document.getElementById('btnSiguienteProducto').disabled = false; }
+    function selectChip(el)    { el.classList.toggle('selected'); }
   </script>
 </body>
 </html>
